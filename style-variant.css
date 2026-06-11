@@ -1,0 +1,292 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GERAL */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: #0056b3;
+    color: white;
+    border-bottom: 5px solid #004085;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PRODUTO */
+
+.product-detail {
+    margin-top: 40px;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-info {
+    flex: 2;
+}
+
+/* ELEMENTOS DO TESTE A/B */
+
+.premium-badge {
+    display: inline-block;
+    background: #ffd700;
+    color: #333;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.product-title {
+    color: #0056b3;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.product-category {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.current-price {
+    display: block;
+    color: #e67e22;
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.sales-info {
+    color: #28a745;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.product-description {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.benefits-box {
+    background: #f8f9fa;
+    border-left: 5px solid #28a745;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.benefits-box h3 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.benefits-box ul {
+    margin-left: 20px;
+}
+
+.benefits-box li {
+    margin-bottom: 8px;
+}
+
+.stock-alert {
+    color: #dc3545;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* CTA PRINCIPAL */
+
+.add-to-cart-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 18px;
+    width: 100%;
+    max-width: 320px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.15rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background: #218838;
+    transform: scale(1.03);
+}
+
+/* CARACTERÍSTICAS */
+
+.product-features {
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.product-features h3 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.product-features ul {
+    margin-left: 20px;
+}
+
+.product-features li {
+    margin-bottom: 8px;
+}
+
+/* PRODUTOS RELACIONADOS */
+
+.featured-products {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.featured-products h2 {
+    text-align: center;
+    color: #0056b3;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.card-category {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.card-price {
+    color: #e67e22;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn-small {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn-small:hover {
+    background: #0056b3;
+}
+
+/* FOOTER */
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .product-detail {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .product-title {
+        font-size: 1.8rem;
+    }
+
+    .current-price {
+        font-size: 2.2rem;
+    }
+
+    .add-to-cart-btn {
+        max-width: 100%;
+    }
+}
